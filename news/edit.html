@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Редактирование новостей</title>
+    <link rel="stylesheet" href="../site/styles/global.css">
+    <link rel="stylesheet" href="../site/styles/static.css">
+</head>
+<body>
+    <main class="page">
+        <div class="shell">
+            <div class="topBarRow">
+                <div class="titlePanel">
+                    <a href="./index.html" class="backButton" aria-label="Назад">
+                        <img src="../site/assets/Back.svg" alt="" class="backArrow">
+                    </a>
+                    <span class="titleText">Редактирование новостей</span>
+                </div>
+
+                <button class="saveButton" form="news-form" type="submit">Сохранить</button>
+            </div>
+
+            <form id="news-form" action="./saved.html" class="newsGrid">
+                <article class="newsCard">
+                    <img src="../site/assets/1.png" alt="Роботизация">
+                    <label class="fieldLabel" for="news-title-1">Заголовок</label>
+                    <input id="news-title-1" class="formField" value="Стартовал сезон роботизации в Санкт-Петербурге">
+                    <label class="fieldLabel" for="news-text-1">Текст</label>
+                    <textarea id="news-text-1" class="textArea">Компания делится новостями отрасли и ключевыми событиями в производственной среде.</textarea>
+                </article>
+
+                <article class="newsCard">
+                    <img src="../site/assets/22.png" alt="Подарки">
+                    <label class="fieldLabel" for="news-title-2">Заголовок</label>
+                    <input id="news-title-2" class="formField" value="Фабрика новогоднего настроения для наших защитников">
+                    <label class="fieldLabel" for="news-text-2">Текст</label>
+                    <textarea id="news-text-2" class="textArea">Внутренняя корпоративная новость о праздничной инициативе для сотрудников предприятия.</textarea>
+                </article>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

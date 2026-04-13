@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Редактирование документа</title>
+    <link rel="stylesheet" href="../site/styles/global.css">
+    <link rel="stylesheet" href="../site/styles/static.css">
+</head>
+<body>
+    <main class="page">
+        <div class="shell">
+            <div class="topBarRow">
+                <div class="titlePanel">
+                    <a href="./document.html" class="backButton" aria-label="Назад">
+                        <img src="../site/assets/Back.svg" alt="" class="backArrow">
+                    </a>
+                    <span class="titleText">Редактирование документа</span>
+                </div>
+
+                <button class="saveButton" form="document-form" type="submit">Сохранить</button>
+            </div>
+
+            <form id="document-form" action="./saved.html" class="twoCol">
+                <article class="previewCard">
+                    <div class="docIconCircle"><img src="../site/assets/doc.svg" alt=""></div>
+                    <h1 class="documentTitle">Установка Microsoft Lync 2013</h1>
+                    <p class="newsSummary">Измените основные поля документа и перейдите на статический экран сохранения.</p>
+                </article>
+
+                <section class="panel fieldStack">
+                    <label class="fieldLabel" for="document-title">Название документа</label>
+                    <input id="document-title" class="formField" value="Установка Microsoft Lync 2013">
+
+                    <label class="fieldLabel" for="document-type">Тип файла</label>
+                    <input id="document-type" class="formField" value="DOCX">
+
+                    <label class="fieldLabel" for="document-category">Категория</label>
+                    <input id="document-category" class="formField" value="Microsoft">
+
+                    <label class="fieldLabel" for="document-description">Описание</label>
+                    <textarea id="document-description" class="textArea">Пошаговая инструкция по установке, первичной настройке и проверке соединения.</textarea>
+                </section>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

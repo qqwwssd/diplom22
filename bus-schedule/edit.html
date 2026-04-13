@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Редактирование расписания автобусов</title>
+    <link rel="stylesheet" href="../site/styles/global.css">
+    <link rel="stylesheet" href="../site/styles/static.css">
+</head>
+<body>
+    <main class="page">
+        <div class="shell">
+            <div class="topBarRow">
+                <div class="titlePanel">
+                    <a href="./index.html" class="backButton" aria-label="Назад">
+                        <img src="../site/assets/Back.svg" alt="" class="backArrow">
+                    </a>
+                    <span class="titleText">Редактирование расписания автобусов</span>
+                </div>
+
+                <button class="saveButton" form="bus-form" type="submit">Сохранить</button>
+            </div>
+
+            <form id="bus-form" action="./saved.html" class="columns">
+                <div class="stack">
+                    <article class="routeCard">
+                        <div class="routeHero">
+                            <div class="routeHeaderRow">
+                                <div class="routeIcon"><img src="../site/assets/bas.svg" alt=""></div>
+                                <div>
+                                    <h2 class="routeName">Маршрут 1</h2>
+                                    <p class="routeSub">10 остановок</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="routeBody fieldStack">
+                            <label class="fieldLabel" for="route1-time">Время отправления</label>
+                            <input id="route1-time" class="formField" value="06:30">
+                            <label class="fieldLabel" for="route1-stops">Остановки</label>
+                            <textarea id="route1-stops" class="textArea">Северный парк
+Лагерный сад
+улица Советская
+Дворец спорта
+Площадь Дзержинского</textarea>
+                            <label class="fieldLabel" for="route1-return">Обратный рейс</label>
+                            <input id="route1-return" class="formField" value="17:00">
+                        </div>
+                    </article>
+
+                    <article class="routeCard">
+                        <div class="routeHero">
+                            <div class="routeHeaderRow">
+                                <div class="routeIcon"><img src="../site/assets/bas.svg" alt=""></div>
+                                <div>
+                                    <h2 class="routeName">Маршрут 3</h2>
+                                    <p class="routeSub">8 остановок</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="routeBody fieldStack">
+                            <label class="fieldLabel" for="route3-time">Время отправления</label>
+                            <input id="route3-time" class="formField" value="06:30">
+                            <label class="fieldLabel" for="route3-stops">Остановки</label>
+                            <textarea id="route3-stops" class="textArea">Солнечный
+улица Бирюкова
+Автопарк
+Дом книги
+Южная</textarea>
+                            <label class="fieldLabel" for="route3-return">Обратный рейс</label>
+                            <input id="route3-return" class="formField" value="17:00">
+                        </div>
+                    </article>
+                </div>
+
+                <div class="stack">
+                    <article class="routeCard">
+                        <div class="routeHero">
+                            <div class="routeHeaderRow">
+                                <div class="routeIcon"><img src="../site/assets/bas.svg" alt=""></div>
+                                <div>
+                                    <h2 class="routeName">Маршрут 2</h2>
+                                    <p class="routeSub">9 остановок</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="routeBody fieldStack">
+                            <label class="fieldLabel" for="route2-time">Время отправления</label>
+                            <input id="route2-time" class="formField" value="06:30">
+                            <label class="fieldLabel" for="route2-stops">Остановки</label>
+                            <textarea id="route2-stops" class="textArea">поселок Зональная станция
+Коммунальный мост
+Площадь Ленина
+ЦУМ
+Южная</textarea>
+                            <label class="fieldLabel" for="route2-return">Обратный рейс</label>
+                            <input id="route2-return" class="formField" value="17:00">
+                        </div>
+                    </article>
+
+                    <article class="routeCard">
+                        <div class="routeHero">
+                            <div class="routeHeaderRow">
+                                <div class="routeIcon"><img src="../site/assets/bas.svg" alt=""></div>
+                                <div>
+                                    <h2 class="routeName">Маршрут 4</h2>
+                                    <p class="routeSub">8 остановок</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="routeBody fieldStack">
+                            <label class="fieldLabel" for="route4-time">Время отправления</label>
+                            <input id="route4-time" class="formField" value="06:30">
+                            <label class="fieldLabel" for="route4-stops">Остановки</label>
+                            <textarea id="route4-stops" class="textArea">Спичфабрика
+улица Международная
+Иркутский тракт
+Площадь Кирова
+Карандашная фабрика</textarea>
+                            <label class="fieldLabel" for="route4-return">Обратный рейс</label>
+                            <input id="route4-return" class="formField" value="17:00">
+                        </div>
+                    </article>
+                </div>
+            </form>
+        </div>
+    </main>
+</body>
+</html>

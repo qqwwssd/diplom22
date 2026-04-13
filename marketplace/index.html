@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Купи продай</title>
+    <link rel="stylesheet" href="../site/styles/global.css">
+    <link rel="stylesheet" href="../site/styles/static.css">
+</head>
+<body>
+    <main class="page">
+        <div class="shell">
+            <div class="topBarRow">
+                <div class="titlePanel">
+                    <a href="../index.html" class="backButton" aria-label="Назад на главную">
+                        <img src="../site/assets/Back.svg" alt="" class="backArrow">
+                    </a>
+                    <span class="titleText">Купи продай</span>
+                </div>
+
+                <div class="actions">
+                    <a href="./moderation.html" class="actionButton" aria-label="Модерация">
+                        <img src="../site/assets/store.svg" alt="" class="toolbarSvg">
+                    </a>
+                    <a href="./index.html" class="actionButton" aria-label="Обновить">
+                        <img src="../site/assets/repeat.svg" alt="" class="toolbarSvg">
+                    </a>
+                </div>
+            </div>
+
+            <section class="searchPanel">
+                <label class="fieldLabel" for="market-search">Поиск объявлений</label>
+                <input id="market-search" class="searchInput" value="Тест" aria-label="Поиск объявлений">
+                <div class="filtersRow">
+                    <span class="filterChip">Категория</span>
+                    <span class="filterChip">Состояние</span>
+                    <span class="filterChip active">По дате</span>
+                </div>
+            </section>
+
+            <section class="marketGrid">
+                <article class="marketCard">
+                    <img src="../site/assets/test1.png" alt="Объявление 1">
+                    <h2 class="cardTitle">Тест</h2>
+                    <div class="price">500 000,00 ₽</div>
+                    <div class="badgesRow">
+                        <span class="badge">Не съедобное</span>
+                        <span class="badge">Как новое</span>
+                    </div>
+                </article>
+
+                <article class="marketCard">
+                    <img src="../site/assets/test2.png" alt="Объявление 2">
+                    <h2 class="cardTitle">Тест</h2>
+                    <div class="price">500 000,00 ₽</div>
+                    <div class="badgesRow">
+                        <span class="badge">Не съедобное</span>
+                        <span class="badge">Новое</span>
+                    </div>
+                </article>
+
+                <article class="marketCard">
+                    <img src="../site/assets/test3.png" alt="Объявление 3">
+                    <h2 class="cardTitle">Тест</h2>
+                    <div class="price">500 000,00 ₽</div>
+                    <div class="badgesRow">
+                        <span class="badge">Не съедобное</span>
+                        <span class="badge">Как новое</span>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

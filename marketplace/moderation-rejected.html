@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отклоненные объявления</title>
+    <link rel="stylesheet" href="../site/styles/global.css">
+    <link rel="stylesheet" href="../site/styles/static.css">
+</head>
+<body>
+    <main class="page">
+        <div class="shell">
+            <div class="titlePanel">
+                <a href="./index.html" class="backButton" aria-label="Назад">
+                    <img src="../site/assets/Back.svg" alt="" class="backArrow">
+                </a>
+                <span class="titleText">Модерация объявлений</span>
+            </div>
+
+            <div class="tabsRow pageGap">
+                <a href="./moderation.html" class="tabButton">На модерации</a>
+                <a href="./moderation-rejected.html" class="tabButton active">Отклоненные</a>
+            </div>
+
+            <section class="marketGrid pageGap">
+                <article class="marketCard">
+                    <img src="../site/assets/test1.png" alt="Отклоненное объявление 1">
+                    <h2 class="cardTitle">Тест</h2>
+                    <div class="price">500 000,00 ₽</div>
+                    <div class="employeeDetail"><strong>Автор:</strong> Тестовый пользователь</div>
+                    <div class="employeeDetail"><strong>Дата:</strong> 10.12.2025 19:58</div>
+                    <div class="noticeCard">
+                        <div class="noticeIcon">!</div>
+                        <div class="noticeText">Объявление отклонено модератором: требуется более точное описание.</div>
+                    </div>
+                </article>
+
+                <article class="marketCard">
+                    <img src="../site/assets/test2.png" alt="Отклоненное объявление 2">
+                    <h2 class="cardTitle">Тест</h2>
+                    <div class="price">500 000,00 ₽</div>
+                    <div class="employeeDetail"><strong>Автор:</strong> Тестовый пользователь</div>
+                    <div class="employeeDetail"><strong>Дата:</strong> 10.12.2025 19:58</div>
+                    <div class="noticeCard">
+                        <div class="noticeIcon">!</div>
+                        <div class="noticeText">Объявление отклонено модератором: необходимо загрузить корректное фото товара.</div>
+                    </div>
+                </article>
+            </section>
+        </div>
+    </main>
+</body>
+</html>

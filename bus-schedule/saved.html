@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Расписание автобусов обновлено</title>
+    <link rel="stylesheet" href="../site/styles/global.css">
+    <link rel="stylesheet" href="../site/styles/static.css">
+</head>
+<body>
+    <main class="page">
+        <div class="shell">
+            <div class="topBarRow">
+                <div class="titlePanel">
+                    <a href="../index.html" class="backButton" aria-label="Назад на главную">
+                        <img src="../site/assets/Back.svg" alt="" class="backArrow">
+                    </a>
+                    <span class="titleText">Расписание автобусов</span>
+                </div>
+
+                <div class="actions">
+                    <a href="./edit.html" class="actionButton" aria-label="Редактировать">
+                        <img src="../site/assets/ediit.svg" alt="" class="toolbarSvg">
+                    </a>
+                    <a href="./saved.html" class="actionButton" aria-label="Обновить">
+                        <img src="../site/assets/repeat.svg" alt="" class="toolbarSvg">
+                    </a>
+                </div>
+            </div>
+
+            <div class="banner">Расписание обновлено</div>
+
+            <section class="columns pageGap">
+                <div class="stack">
+                    <article class="routeCard">
+                        <div class="routeHero">
+                            <div class="routeHeaderRow">
+                                <div class="routeIcon"><img src="../site/assets/bas.svg" alt=""></div>
+                                <div>
+                                    <h2 class="routeName">Маршрут 1</h2>
+                                    <p class="routeSub">10 остановок</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="routeBody">
+                            <div class="metaRow"><span>Время отправления:</span><span class="timeBadge">06:30</span></div>
+                            <ol class="stopList">
+                                <li>Северный парк</li>
+                                <li>Лагерный сад</li>
+                                <li>улица Советская</li>
+                                <li>Дворец спорта</li>
+                                <li>Площадь Дзержинского</li>
+                            </ol>
+                            <div class="returnBadge">Обратный рейс: 17:00</div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="stack">
+                    <article class="routeCard">
+                        <div class="routeHero">
+                            <div class="routeHeaderRow">
+                                <div class="routeIcon"><img src="../site/assets/bas.svg" alt=""></div>
+                                <div>
+                                    <h2 class="routeName">Маршрут 2</h2>
+                                    <p class="routeSub">9 остановок</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="routeBody">
+                            <div class="metaRow"><span>Время отправления:</span><span class="timeBadge">06:30</span></div>
+                            <ol class="stopList">
+                                <li>поселок Зональная станция</li>
+                                <li>Коммунальный мост</li>
+                                <li>Площадь Ленина</li>
+                                <li>ЦУМ</li>
+                                <li>Южная</li>
+                            </ol>
+                            <div class="returnBadge">Обратный рейс: 17:00</div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+</body>
+</html>
